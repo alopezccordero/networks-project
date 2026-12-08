@@ -131,5 +131,5 @@ The following video demonstrates a personalized spoken
 briefing delivered through the Amazon Echo Dot.
 
 <video width="700" controls>
-  <source src="demonstrations/IMG_2291.mov" type="video/quicktime">
+  <source src="demonstrations/IMG_2291.mp4" type="video/quicktime">
 </video>
