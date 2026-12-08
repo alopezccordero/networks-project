@@ -50,7 +50,6 @@ In addition to using a local wireless network, Tailscale was used for private ov
 
 While remote administration is done through the Tailscale network, the ThinkCentre (self-hosted server) accesses the projector through LAN. The Echo Dot communication is managed by Amazon's cloud insfrastructure. 
 
-[Network topology diagram](topology_diagram.png)
 
 ### Virtual Private Network & Remote Access
 
@@ -76,7 +75,7 @@ Information includes processor usage, memory usage, disk usage, service update, 
 
 ### HTTPS Implementation
 
-TLS was implemented and integrated with a private Certificate Authority and a server sertificate to encrypt the information exchanged between the projector and the self-hosted server using OpenSSL since. Additioanlly, the source-IP allowlist was specified in the Python backend scripts for authorized access.
+TLS was implemented and integrated with a private Certificate Authority and a server sertificate to encrypt the information exchanged between the projector and the self-hosted server using OpenSSL. Additioanlly, the source-IP allowlist was specified in the Python backend scripts for authorized access.
 
 ### IoT integration
 
@@ -130,6 +129,24 @@ Tailscale Serve was configured as an HTTPS reverse proxy to secure Home Assistan
 The following video demonstrates a personalized spoken 
 briefing delivered through the Amazon Echo Dot.
 
-<video width="700" controls>
-  <source src="demonstrations/IMG_2291.mov" type="video/quicktime">
+<video width="640" controls>
+  <source src="demonstrations/IMG_2291.mp4" type="video/mp4">
 </video>
+
+## References
+
+[1] Tailscale, “What is Tailscale?” [Online]. Available: https://tailscale.com/kb/1151/what-is-tailscale
+
+[2] Tailscale, “Tailscale Serve.” [Online]. Available: https://tailscale.com/kb/1312/serve
+
+[3] OpenBSD, “ssh(1)—OpenSSH remote login client.” [Online]. Available: https://man.openbsd.org/ssh
+
+[4] Python Software Foundation, “ssl—TLS/SSL wrapper for socket objects.” [Online]. Available: https://docs.python.org/3/library/ssl.html
+
+[5] Roku, “ifHttpAgent,” *Roku Developer Documentation*. [Online]. Available: https://developer.roku.com/dev/docs/ifhttpagent
+
+[6] Home Assistant, “Alexa Devices.” [Online]. Available: https://www.home-assistant.io/integrations/alexa_devices/
+
+[7] Home Assistant, “Authentication API,” *Home Assistant Developer Documentation*. [Online]. Available: https://developers.home-assistant.io/docs/auth_api/
+
+[8] Nous Research, “Hermes Agent Documentation.” [Online]. Available: https://hermes-agent.nousresearch.com/docs/
