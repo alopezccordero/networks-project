@@ -144,19 +144,19 @@ briefing delivered through the Amazon Echo Dot.
 
 ## References
 
-[1] Tailscale, “What is Tailscale?” [Online]. Available: https://tailscale.com/kb/1151/what-is-tailscale
+- Tailscale, “What is Tailscale?” [Online]. Available: https://tailscale.com/kb/1151/what-is-tailscale
 
-[2] Tailscale, “Tailscale Serve.” [Online]. Available: https://tailscale.com/kb/1312/serve
+- Tailscale, “Tailscale Serve.” [Online]. Available: https://tailscale.com/kb/1312/serve
 
-[3] OpenBSD, “ssh(1)—OpenSSH remote login client.” [Online]. Available: https://man.openbsd.org/ssh
+- OpenBSD, “ssh(1)—OpenSSH remote login client.” [Online]. Available: https://man.openbsd.org/ssh
 
-[4] Python Software Foundation, “ssl—TLS/SSL wrapper for socket objects.” [Online]. Available: https://docs.python.org/3/library/ssl.html
+- Python Software Foundation, “ssl—TLS/SSL wrapper for socket objects.” [Online]. Available: https://docs.python.org/3/library/ssl.html
 
-[5] Roku, “ifHttpAgent,” *Roku Developer Documentation*. [Online]. Available: https://developer.roku.com/dev/docs/ifhttpagent
+- Roku, “ifHttpAgent,” *Roku Developer Documentation*. [Online]. Available: https://developer.roku.com/dev/docs/ifhttpagent
 
-[6] Home Assistant, “Alexa Devices.” [Online]. Available: https://www.home-assistant.io/integrations/alexa_devices/
+- Home Assistant, “Alexa Devices.” [Online]. Available: https://www.home-assistant.io/integrations/alexa_devices/
 
-[7] Home Assistant, “Authentication API,” *Home Assistant Developer Documentation*. [Online]. Available: https://developers.home-assistant.io/docs/auth_api/
+- Home Assistant, “Authentication API,” *Home Assistant Developer Documentation*. [Online]. Available: https://developers.home-assistant.io/docs/auth_api/
 
-[8] Nous Research, “Hermes Agent Documentation.” [Online]. Available: https://hermes-agent.nousresearch.com/docs/
+- Nous Research, “Hermes Agent Documentation.” [Online]. Available: https://hermes-agent.nousresearch.com/docs/
 
