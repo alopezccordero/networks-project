@@ -55,9 +55,6 @@ While remote administration is done through the Tailscale network, the ThinkCent
 | File | Description |
 |---|---|
 | `server/metrics.py` | Collects necessary information to fulfill dashboard pages and handles HTTP get requests. |
-
-
-
 | `server/https_metrics.py` | Implements TLS encryption between the server and Roku projector. |
 | `roku/MetricsTask.brs` | Handles asynchronous HTTPS requests, server certificate verification and validation of the JSON responses received from the server. |
 | `scripts/generate_certificates.py` | Generates a private Certificate Authority (CA) and server certificates using OpenSSL. |
