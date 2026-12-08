@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>README</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+</head>
+<body>
+<h1 id="project-overview--motivation">Project Overview &amp;
+Motivation</h1>
+<p>Student: Alejandro Lopez Cordero</p>
+<p>Nowadays, student face several difficulties throughout their academic
+journeys that could directly be addressed by AI. Some of the examples
+are but not limited to missing homework deadlines, looking for course
+office-hours, applying to internships, drafting emails to professors or
+simply loosing track of what needs to be prioritized.</p>
+<p>When a Large Language Model (either local or cloud-based) is coupled
+with tools, memory, planning loops and access to a self-hosted server
+and IoT devices through the network, it is no longer just a LLM, but an
+AI-Agent that could potentially help a student to spend less time on
+low-priority tasks.</p>
+<p>The main motivation of this project is to automate the different
+low-priority tasks in a student’s daily life, to reduce the likelihood
+of a student overlooking assignments, and to have remote access to
+academic files.</p>
+<p>The objectives are:</p>
+<ul>
+<li>Remote and secure access to a self-hosted server with academic files
+and an AI assistant.</li>
+<li>Deliver schedule, coursework, server-information and priority
+messages to a Roku projector dashboard.</li>
+<li>Deliver personalized spoken daily briefings through an Amazon Echo
+Dot.</li>
+</ul>
+<h1 id="devices--system-implementation">Devices &amp; System
+Implementation</h1>
+<p>This project was implemented using physical devices connected through
+Wireles Local Area Network (LAN) with a self-hosted server (Lenovo
+ThinkCentre) IoT devices and the use of Networks knowledge for secure
+communication (TLS and Public Private Key Encryption).</p>
+<h3 id="hardware-components">Hardware Components</h3>
+<table>
+<thead>
+<tr>
+<th>Device</th>
+<th>Operating System / Platform</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lenovo ThinkCentre M920q</td>
+<td>Arch Linux</td>
+<td>Central server hosting the AI agent, dashboard backend, academic
+information, and Home Assistant.</td>
+</tr>
+<tr>
+<td>MSI Cyborg 15</td>
+<td>Windows</td>
+<td>Remote server administration, software development, and service
+access.</td>
+</tr>
+<tr>
+<td>Aurzen Projector</td>
+<td>Roku OS</td>
+<td>Client responsible for retrieving and displaying information from
+the server.</td>
+</tr>
+<tr>
+<td>Amazon Echo Dot</td>
+<td>Amazon Alexa</td>
+<td>IoT device responsible for delivering spoken briefings and
+announcements.</td>
+</tr>
+<tr>
+<td>iPad</td>
+<td>iPadOS</td>
+<td>Additional device for remote server access.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="network-topology--ip-addressing">Network Topology &amp; IP
+Addressing</h3>
+<p>In addition to using a local wireless network, Tailscale was used for
+private overlay network and for devices to communicate using virtual
+IP's separate from a local network.</p>
+<ul>
+<li>Network address: 192.168.2.0/24</li>
+<li>Subnet mask: 255.255.255.0</li>
+<li>Default gateway: 192.168.2.1</li>
+<li>Broadcast address: 192.168.2.255</li>
+<li>Usable host addresses: 192.168.2.1 - 192.168.2.254</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Device</th>
+<th>Local IPv4 Address</th>
+<th>Tailscale IPv4 Address</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Router</td>
+<td>192.168.2.1</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>ThinkCentre</td>
+<td>192.168.2.99</td>
+<td>100.111.167.15</td>
+</tr>
+<tr>
+<td>MSI Laptop</td>
+<td>192.168.2.100</td>
+<td>100.64.211.32</td>
+</tr>
+<tr>
+<td>Roku Projector</td>
+<td>192.168.2.101</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>iPad</td>
+<td>Not recorded</td>
+<td>100.122.166.56</td>
+</tr>
+<tr>
+<td>Echo Dot</td>
+<td>192.168.2.104</td>
+<td>N/A</td>
+</tr>
+</tbody>
+</table>
+<p>While remote administration is done through the Tailscale network,
+the ThinkCentre (self-hosted server) accesses the projector through LAN.
+The Echo Dot communication is managed by Amazon's cloud
+insfrastructure.</p>
+<h3 id="scripts">Scripts</h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>server/metrics.py</code></td>
+<td>Collects necessary information to fulfill dashboard pages and
+handles HTTP get requests.</td>
+</tr>
+<tr>
+<td><code>server/https_metrics.py</code></td>
+<td>Implements TLS encryption between the server and Roku
+projector.</td>
+</tr>
+<tr>
+<td><code>roku/MetricsTask.brs</code></td>
+<td>Handles asynchronous HTTPS requests, server certificate verification
+and validation of the JSON responses received from the server.</td>
+</tr>
+<tr>
+<td><code>scripts/generate_certificates.py</code></td>
+<td>Generates a private Certificate Authority (CA) and server
+certificates using OpenSSL.</td>
+</tr>
+<tr>
+<td><code>integrations/echo_control.py</code></td>
+<td>Communicates through HTTPS requests with Home Assistant. Deliveres
+spoken anouncements to Echo Dot.</td>
+</tr>
+<tr>
+<td><code>config/dashboard.env.example</code></td>
+<td>Config exammples - IP addresses - authorized clients - ports.</td>
+</tr>
+<tr>
+<td><code>config/roku-dashboard-https.service.example</code></td>
+<td>Sets the roku-dashboard HTTPS backend as a linux server. Restarts
+automatically if server fails.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="virtual-private-network--remote-access">Virtual Private Network
+&amp; Remote Access</h3>
+<p>Tailscale was used to establish a Virtual Private Network between the
+self-hosted server (ThinkCentre) and laptop/ipad. Tailscale uses
+Wireguard to encrypt the communication between all the devices in the
+Virtual Network.</p>
+<p><img src="https://raw.githubusercontent.com/alopezccordero/networks-project/main/screenshots//tailscale.png" alt="Tailscale status" /></p>
+<p>SSH protocol was configured on both the laptop and the ipad to
+communicate with the self-hosted server using a cryptographic key-based
+authentication</p>
+<p><img src="https://raw.githubusercontent.com/alopezccordero/networks-project/main/screenshots//ssh_settings.png" alt="SSH settings" /></p>
+<p>The implementation allows the user to access remotely the different
+files needed (syllabus, resume, calendar) and an AI assistant to manage
+briefings, alarms, priority tasks and services (which can also be
+managed by the user through SSH).</p>
+<h2 id="client-server-communication">Client-Server communication</h2>
+<p>The communication between the Roku projector and the self-hosted
+server fits the <em>Client Server Architecture</em>. This communication
+process uses a custom Python backend that retrieves system information
+and structured data using JSON.</p>
+<ul>
+<li>Client: Roku app on the projector (192.168.2.101) requests dashboard
+information.</li>
+<li>Server: Python HTTPS service (192.168.2.99:8443) processes the
+request and sends the JSON.</li>
+<li>The client repeats this process periodically to display updated
+information.</li>
+</ul>
+<p>Information includes processor usage, memory usage, disk usage,
+service update, services health, academic deadlines, schedules and
+important messages</p>
+<h3 id="https-implementation">HTTPS Implementation</h3>
+<p>TLS was implemented and integrated with a private Certificate
+Authority and a server sertificate to encrypt the information exchanged
+between the projector and the self-hosted server using OpenSSL.
+Additioanlly, the source-IP allowlist was specified in the Python
+backend scripts for authorized access.</p>
+<h3 id="iot-integration">IoT integration</h3>
+<p>Home Assistant service was used as the intermediary between the
+self-hosted server and the Amazon Echo Dot.</p>
+<p>Home Assistant and Echo Dot allows the AI assistant to send spoken
+announcements and briefints (briefing video located in
+demonstrations).</p>
+<p>Tailscale Serve was configured as an HTTPS reverse proxy to secure
+Home Assistant access. the reverse proxy receives HTTPS requests through
+TCP port 8444 and forwards the requests to Home Assistant. The requests
+to Home Assistant are handled by a Python integration.</p>
+<p><img src="https://raw.githubusercontent.com/alopezccordero/networks-project/main/screenshots//home_assistant.png" alt="Home Assistant" /></p>
+<h3 id="diagrams">Diagrams</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/alopezccordero/networks-project/main/screenshots//lan_diagram.png" width="45%">
+  <img src="https://raw.githubusercontent.com/alopezccordero/networks-project/main/screenshots//tailscale_diagram.png" width="45%">
+</p>
+
+<h1 id="demonstration--verification">Demonstration &amp;
+Verification</h1>
+<h3 id="roku-dashboard-demonstration">Roku Dashboard Demonstration</h3>
+<p align="center">
+  <img src="demonstrations/IMG_2280.jpeg" width="48%">
+  <img src="demonstrations/IMG_2281.jpeg" width="48%">
+</p>
+
+<p align="center">
+  <img src="demonstrations/IMG_2282.jpeg" width="48%">
+  <img src="demonstrations/IMG_2283.jpeg" width="48%">
+</p>
+
+<p align="center">
+  <img src="demonstrations/IMG_2284.jpeg" width="48%">
+  <img src="demonstrations/IMG_2285.jpeg" width="48%">
+</p>
+
+<p align="center">
+  <img src="demonstrations/IMG_2286.jpeg" width="48%">
+  <img src="demonstrations/IMG_2287.jpeg" width="48%">
+</p>
+
+<p align="center">
+  <img src="demonstrations/IMG_2288.jpeg" width="48%">
+</p>
+
+<h3 id="amazon-echo-dot-briefing-demonstration">Amazon Echo Dot Briefing
+Demonstration</h3>
+<p>The following video demonstrates a personalized spoken briefing
+delivered through the Amazon Echo Dot.</p>
+<p><a
+href="https://drive.google.com/file/d/1Ql5onGJnPs0tEVWeLv90O8-9L3Gugwev/view?usp=sharing">Watch
+the Amazon Echo Dot Briefing (Video)</a></p>
+<h2 id="references">References</h2>
+<ul>
+<li><p>Tailscale, “What is Tailscale?” [Online]. Available: <a
+href="https://tailscale.com/kb/1151/what-is-tailscale">https://tailscale.com/kb/1151/what-is-tailscale</a></p></li>
+<li><p>Tailscale, “Tailscale Serve.” [Online]. Available: <a
+href="https://tailscale.com/kb/1312/serve">https://tailscale.com/kb/1312/serve</a></p></li>
+<li><p>OpenBSD, “ssh(1)—OpenSSH remote login client.” [Online].
+Available: <a
+href="https://man.openbsd.org/ssh">https://man.openbsd.org/ssh</a></p></li>
+<li><p>Python Software Foundation, “ssl—TLS/SSL wrapper for socket
+objects.” [Online]. Available: <a
+href="https://docs.python.org/3/library/ssl.html">https://docs.python.org/3/library/ssl.html</a></p></li>
+<li><p>Roku, “ifHttpAgent,” <em>Roku Developer Documentation</em>.
+[Online]. Available: <a
+href="https://developer.roku.com/dev/docs/ifhttpagent">https://developer.roku.com/dev/docs/ifhttpagent</a></p></li>
+<li><p>Home Assistant, “Alexa Devices.” [Online]. Available: <a
+href="https://www.home-assistant.io/integrations/alexa_devices/">https://www.home-assistant.io/integrations/alexa_devices/</a></p></li>
+<li><p>Home Assistant, “Authentication API,” <em>Home Assistant
+Developer Documentation</em>. [Online]. Available: <a
+href="https://developers.home-assistant.io/docs/auth_api/">https://developers.home-assistant.io/docs/auth_api/</a></p></li>
+<li><p>Nous Research, “Hermes Agent Documentation.” [Online]. Available:
+<a
+href="https://hermes-agent.nousresearch.com/docs/">https://hermes-agent.nousresearch.com/docs/</a></p></li>
+</ul>
+</body>
+</html>
