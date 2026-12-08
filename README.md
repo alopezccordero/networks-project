@@ -129,6 +129,7 @@ Tailscale Serve was configured as an HTTPS reverse proxy to secure Home Assistan
 The following video demonstrates a personalized spoken 
 briefing delivered through the Amazon Echo Dot.
 
+<<<<<<< HEAD
 <video width="640" controls>
   <source src="demonstrations/IMG_2291.mp4" type="video/mp4">
 </video>
@@ -150,3 +151,8 @@ briefing delivered through the Amazon Echo Dot.
 [7] Home Assistant, “Authentication API,” *Home Assistant Developer Documentation*. [Online]. Available: https://developers.home-assistant.io/docs/auth_api/
 
 [8] Nous Research, “Hermes Agent Documentation.” [Online]. Available: https://hermes-agent.nousresearch.com/docs/
+=======
+<video width="700" controls>
+  <source src="demonstrations/IMG_2291.mp4" type="video/quicktime">
+</video>
+>>>>>>> 72c5fd8c94eda9bbcc09c54d02bb0b1d655fbb25
