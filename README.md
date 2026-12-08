@@ -50,6 +50,20 @@ In addition to using a local wireless network, Tailscale was used for private ov
 
 While remote administration is done through the Tailscale network, the ThinkCentre (self-hosted server) accesses the projector through LAN. The Echo Dot communication is managed by Amazon's cloud insfrastructure. 
 
+### Scripts
+
+| File | Description |
+|---|---|
+| `server/metrics.py` | Collects necessary information to fulfill dashboard pages and handles HTTP get requests. |
+
+
+
+| `server/https_metrics.py` | Implements TLS encryption between the server and Roku projector. |
+| `roku/MetricsTask.brs` | Handles asynchronous HTTPS requests, server certificate verification and validation of the JSON responses received from the server. |
+| `scripts/generate_certificates.py` | Generates a private Certificate Authority (CA) and server certificates using OpenSSL. |
+| `integrations/echo_control.py` | Communicates through HTTPS requests with Home Assistant. Deliveres spoken anouncements to Echo Dot. |
+| `config/dashboard.env.example` | Config exammples - IP addresses - authorized clients - ports. |
+| `config/roku-dashboard-https.service.example` | Sets the roku-dashboard HTTPS backend as a linux server. Restarts automatically if server fails. |
 
 ### Virtual Private Network & Remote Access
 
