@@ -129,7 +129,6 @@ Tailscale Serve was configured as an HTTPS reverse proxy to secure Home Assistan
 The following video demonstrates a personalized spoken 
 briefing delivered through the Amazon Echo Dot.
 
-<<<<<<< HEAD
 <video width="640" controls>
   <source src="demonstrations/IMG_2291.mp4" type="video/mp4">
 </video>
@@ -155,4 +154,3 @@ briefing delivered through the Amazon Echo Dot.
 <video width="700" controls>
   <source src="demonstrations/IMG_2291.mp4" type="video/quicktime">
 </video>
->>>>>>> 72c5fd8c94eda9bbcc09c54d02bb0b1d655fbb25
