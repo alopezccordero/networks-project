@@ -1,4 +1,7 @@
 # Project Overview & Motivation
+
+Student: Alejandro Lopez Cordero
+
 Nowadays, student face several difficulties throughout their academic journeys that could directly be addressed by AI. Some of the examples are but not limited to missing homework deadlines, looking for course office-hours, applying to internships, drafting emails to professors or simply loosing track of what needs to be prioritized.
 
 
