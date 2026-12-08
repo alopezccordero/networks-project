@@ -98,7 +98,7 @@ Tailscale Serve was configured as an HTTPS reverse proxy to secure Home Assistan
 
 # Demonstration & Verification
 
-## Roku Dashboard Demonstration
+### Roku Dashboard Demonstration
 
 <p align="center">
   <img src="demonstrations/IMG_2280.jpeg" width="48%">
@@ -124,14 +124,12 @@ Tailscale Serve was configured as an HTTPS reverse proxy to secure Home Assistan
   <img src="demonstrations/IMG_2288.jpeg" width="48%">
 </p>
 
-## Amazon Echo Dot Briefing Demonstration
+### Amazon Echo Dot Briefing Demonstration
 
 The following video demonstrates a personalized spoken 
 briefing delivered through the Amazon Echo Dot.
 
-<video width="640" controls>
-  <source src="demonstrations/IMG_2291.mp4" type="video/mp4">
-</video>
+[Watch the Amazon Echo Dot Briefing](demonstrations/IMG_2291.mp4)
 
 ## References
 
