@@ -160,6 +160,3 @@ briefing delivered through the Amazon Echo Dot.
 
 [8] Nous Research, “Hermes Agent Documentation.” [Online]. Available: https://hermes-agent.nousresearch.com/docs/
 
-<video width="700" controls>
-  <source src="demonstrations/IMG_2291.mp4" type="video/quicktime">
-</video>
